@@ -47,3 +47,4 @@ linuxserver/chrome:latest
 ghcr.io/shen-chris/dsq-docker-wechat:main
 ghcr.io/wttwins/wrong-notebook:latest
 jlesage/handbrake:latest
+aimodcc/agent2api:latest
